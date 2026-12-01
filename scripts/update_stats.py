@@ -11,6 +11,7 @@ NS = "http://www.w3.org/2000/svg"
 ET.register_namespace("", NS)
 USER = "aidangarske"
 CARD = Path("assets/github-stats.svg")
+LANGUAGES = Path("assets/top-languages.svg")
 
 
 def gh(*args):
@@ -38,10 +39,18 @@ def contributed_to():
     return gh("graphql", "-f", "query=" + query)["data"]["user"]["repositoriesContributedTo"]["totalCount"]
 
 
+def career_commits(path=LANGUAGES):
+    # Commit search sees only public repos; the languages card counts private history too.
+    node = ET.parse(path).getroot().find(".//{%s}metadata[@id='language-data']" % NS)
+    if node is None or not node.text:
+        raise ValueError("Languages card has no commit totals")
+    return int(json.loads(node.text)["career_commits"])
+
+
 def fetch():
     return {
         "stars": stars(),
-        "commits": search("commits", "author:%s" % USER),
+        "commits": career_commits(),
         "prs": search("issues", "author:%s type:pr is:public" % USER),
         "prs-merged": search("issues", "author:%s type:pr is:merged is:public" % USER),
         "prs-reviewed": search("issues", "reviewed-by:%s -author:%s type:pr is:public" % (USER, USER)),
@@ -66,7 +75,7 @@ def apply(root, stats):
     if metadata is None:
         metadata = ET.SubElement(root, "{%s}metadata" % NS)
     metadata.set("id", "github-api-stats")
-    metadata.text = json.dumps({"source": "GitHub REST and GraphQL APIs, public activity", **stats})
+    metadata.text = json.dumps({"source": "GitHub APIs (public activity); commits from authored public and private history", **stats})
 
 
 def main():

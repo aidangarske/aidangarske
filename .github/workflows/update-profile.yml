@@ -39,13 +39,6 @@ jobs:
           key: profile-history-v1-${{ github.run_id }}
           restore-keys: profile-history-v1-
 
-      - name: Refresh stats card from the GitHub API
-        id: stats
-        continue-on-error: true
-        run: python3 scripts/update_stats.py
-        env:
-          GH_TOKEN: ${{ secrets.GITHUB_TOKEN }}
-
       - name: Generate all-time languages and career LOC totals
         id: languages
         continue-on-error: true
@@ -60,6 +53,13 @@ jobs:
           GH_TOKEN: ${{ secrets.GITHUB_TOKEN }}
           PRIVATE_STATS_TOKEN: ${{ secrets.PROFILE_STATS_TOKEN }}
           PROFILE_HISTORY_CACHE: ${{ runner.temp }}/profile-history
+
+      - name: Refresh stats card from the GitHub API
+        id: stats
+        continue-on-error: true
+        run: python3 scripts/update_stats.py
+        env:
+          GH_TOKEN: ${{ secrets.GITHUB_TOKEN }}
 
       - name: Align the skyline with the stacked stats and languages
         run: python3 scripts/build_profile_layout.py

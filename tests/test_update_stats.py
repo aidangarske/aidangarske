@@ -32,6 +32,10 @@ class StatsCardTests(unittest.TestCase):
         self.assertEqual(update_stats.short(9300), "9.3k")
         self.assertEqual(update_stats.short(776), "776")
 
+    def test_commits_come_from_private_inclusive_languages_history(self):
+        languages = Path(__file__).resolve().parent.parent / update_stats.LANGUAGES
+        self.assertGreater(update_stats.career_commits(languages), 0)
+
     def test_missing_row_fails_instead_of_saving_partial_card(self):
         with self.assertRaisesRegex(ValueError, "no bogus row"):
             update_stats.apply(self.card(), {"bogus": 1})

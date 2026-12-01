@@ -1,0 +1,25 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1040" height="172" viewBox="0 0 1040 172" role="img" aria-label="Aidan Garske, software engineer at wolfSSL. Portfolio and case studies at aidangarske.github.io">
+<title>Aidan Garske, software engineer at wolfSSL</title>
+<defs><linearGradient id="accent" x1="0" x2="1"><stop offset="0" stop-color="#58A6FF"/><stop offset="1" stop-color="#58A6FF" stop-opacity="0"/></linearGradient></defs>
+<rect width="1040" height="172" rx="6" fill="#020C14"/>
+<rect x="32" y="26" width="64" height="3" rx="1.5" fill="url(#accent)"/>
+<text x="32" y="66" font-family="'Segoe UI', Ubuntu, 'Helvetica Neue', Sans-Serif" font-size="30" font-weight="700" fill="#58A6FF">Aidan Garske</text>
+<text x="32" y="94" font-family="'Segoe UI', Ubuntu, 'Helvetica Neue', Sans-Serif" font-size="16" font-weight="600" fill="#C9D1D9">Software engineer at <tspan fill="#58A6FF">wolfSSL</tspan></text>
+<text x="32" y="116" font-family="'Segoe UI', Ubuntu, 'Helvetica Neue', Sans-Serif" font-size="14" fill="#8B949E">Cryptography, trusted hardware, and firmware</text>
+<rect x="32" y="132" width="159" height="24" rx="12" fill="#0D1F33" stroke="#1F4F80" stroke-width="1"/>
+<text x="111.5" y="148.5" text-anchor="middle" font-family="'Segoe UI', Ubuntu, 'Helvetica Neue', Sans-Serif" font-size="12.5" font-weight="600" fill="#79B8FF">Post-quantum crypto</text>
+<rect x="199" y="132" width="74" height="24" rx="12" fill="#0D1F33" stroke="#1F4F80" stroke-width="1"/>
+<text x="236.0" y="148.5" text-anchor="middle" font-family="'Segoe UI', Ubuntu, 'Helvetica Neue', Sans-Serif" font-size="12.5" font-weight="600" fill="#79B8FF">TPM 2.0</text>
+<rect x="281" y="132" width="52" height="24" rx="12" fill="#0D1F33" stroke="#1F4F80" stroke-width="1"/>
+<text x="307.0" y="148.5" text-anchor="middle" font-family="'Segoe UI', Ubuntu, 'Helvetica Neue', Sans-Serif" font-size="12.5" font-weight="600" fill="#79B8FF">COSE</text>
+<rect x="341" y="132" width="138" height="24" rx="12" fill="#0D1F33" stroke="#1F4F80" stroke-width="1"/>
+<text x="410.0" y="148.5" text-anchor="middle" font-family="'Segoe UI', Ubuntu, 'Helvetica Neue', Sans-Serif" font-size="12.5" font-weight="600" fill="#79B8FF">SPDM attestation</text>
+<rect x="487" y="132" width="88" height="24" rx="12" fill="#0D1F33" stroke="#1F4F80" stroke-width="1"/>
+<text x="531.0" y="148.5" text-anchor="middle" font-family="'Segoe UI', Ubuntu, 'Helvetica Neue', Sans-Serif" font-size="12.5" font-weight="600" fill="#79B8FF">TrustZone</text>
+<rect x="583" y="132" width="102" height="24" rx="12" fill="#0D1F33" stroke="#1F4F80" stroke-width="1"/>
+<text x="634.0" y="148.5" text-anchor="middle" font-family="'Segoe UI', Ubuntu, 'Helvetica Neue', Sans-Serif" font-size="12.5" font-weight="600" fill="#79B8FF">Secure boot</text>
+<rect x="693" y="132" width="67" height="24" rx="12" fill="#0D1F33" stroke="#1F4F80" stroke-width="1"/>
+<text x="726.5" y="148.5" text-anchor="middle" font-family="'Segoe UI', Ubuntu, 'Helvetica Neue', Sans-Serif" font-size="12.5" font-weight="600" fill="#79B8FF">+ more</text>
+<text x="1008" y="66" text-anchor="end" font-family="'Segoe UI', Ubuntu, 'Helvetica Neue', Sans-Serif" font-size="11" font-weight="700" letter-spacing="1.5" fill="#8B949E">PORTFOLIO &amp; CASE STUDIES</text>
+<text x="1008" y="92" text-anchor="end" font-family="'Segoe UI', Ubuntu, 'Helvetica Neue', Sans-Serif" font-size="18" font-weight="600" fill="#58A6FF">aidangarske.github.io →</text>
+</svg>

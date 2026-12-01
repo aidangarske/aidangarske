@@ -1,11 +1,10 @@
+<!--
+Aidan Garske
+Software engineer at wolfSSL (https://github.com/wolfSSL). I work with cryptography, trusted hardware, and firmware: post-quantum crypto, TPM 2.0, COSE and SPDM attestation, TrustZone, secure boot, and more.
+Portfolio and case studies: https://aidangarske.github.io
+-->
+
 <table>
-  <tr>
-    <td colspan="2">
-      <a href="https://aidangarske.github.io">
-        <img width="100%" src="./assets/profile-intro.svg" alt="Aidan Garske, software engineer at wolfSSL working on post-quantum crypto, TPM 2.0, COSE and SPDM attestation, TrustZone, and secure boot. Portfolio and case studies at aidangarske.github.io" />
-      </a>
-    </td>
-  </tr>
   <tr>
     <td width="50%" valign="top">
       <a href="https://github.com/aidangarske?tab=overview">

@@ -39,7 +39,9 @@ jobs:
           key: profile-history-v1-${{ github.run_id }}
           restore-keys: profile-history-v1-
 
-      - name: Refresh original stats card and lifetime PR activity
+      - name: Refresh stats card from the GitHub API
+        id: stats
+        continue-on-error: true
         run: python3 scripts/update_stats.py
         env:
           GH_TOKEN: ${{ secrets.GITHUB_TOKEN }}
@@ -73,8 +75,13 @@ jobs:
           git commit -m "Refresh profile cards"
           git push origin HEAD:main
 
-      - name: Report private statistics failure after saving public updates
-        if: steps.languages.outcome == 'failure'
+      - name: Report statistics failures after saving the other cards
+        if: steps.stats.outcome == 'failure' || steps.languages.outcome == 'failure'
         run: |
-          echo "::error::Language statistics could not refresh. Previous language totals were preserved; public cards were refreshed."
+          if [ "${{ steps.stats.outcome }}" = "failure" ]; then
+            echo "::error::Stats card could not refresh. Previous stats were preserved."
+          fi
+          if [ "${{ steps.languages.outcome }}" = "failure" ]; then
+            echo "::error::Language statistics could not refresh. Previous language totals were preserved."
+          fi
           exit 1

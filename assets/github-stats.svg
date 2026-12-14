@@ -108,7 +108,7 @@
     </svg>
 
       <text class="stat bold" x="25" y="14" style="font-size: 16px">Total Stars:</text>
-      <text class="stat" x="150" y="14" data-testid="stars" style="font-size: 16px">27</text>
+      <text class="stat" x="150" y="14" data-testid="stars" style="font-size: 16px">28</text>
     </g>
   </g><g transform="translate(0, 27)">
     <g class="stagger" style="animation-delay: 600ms" transform="translate(25, 0)">
@@ -138,7 +138,7 @@
     </svg>
 
       <text class="stat bold" x="25" y="14" style="font-size: 16px">PRs merged:</text>
-      <text class="stat" x="150" y="14" data-testid="prs-merged" style="font-size: 16px">711</text>
+      <text class="stat" x="150" y="14" data-testid="prs-merged" style="font-size: 16px">712</text>
     </g>
   </g><g transform="translate(0, 108)">
     <g class="stagger" style="animation-delay: 750ms" transform="translate(25, 0)">
@@ -174,4 +174,4 @@
     </svg>
 
         </g>
-      <style>* { animation: none !important; } .header, .stagger, .rank-text { opacity: 1 !important; } .rank-circle { stroke-dashoffset: 56.366960709065914 !important; } .header { font-size: 20px; }</style><metadata id="github-api-stats">{"source": "GitHub APIs (public activity); commits from authored public and private history", "stars": 27, "commits": 9443, "prs": 860, "prs-merged": 711, "prs-reviewed": 382, "issues": 330, "contribs": 32}</metadata></svg>
+      <style>* { animation: none !important; } .header, .stagger, .rank-text { opacity: 1 !important; } .rank-circle { stroke-dashoffset: 56.366960709065914 !important; } .header { font-size: 20px; }</style><metadata id="github-api-stats">{"source": "GitHub APIs (public activity); commits from authored public and private history", "stars": 28, "commits": 9443, "prs": 860, "prs-merged": 712, "prs-reviewed": 382, "issues": 330, "contribs": 32}</metadata></svg>

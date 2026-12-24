@@ -118,7 +118,7 @@
     </svg>
 
       <text class="stat bold" x="25" y="14" style="font-size: 16px">Total Commits:</text>
-      <text class="stat" x="150" y="14" data-testid="commits" style="font-size: 16px">9.9k</text>
+      <text class="stat" x="150" y="14" data-testid="commits" style="font-size: 16px">10k</text>
     </g>
   </g><g transform="translate(0, 54)">
     <g class="stagger" style="animation-delay: 750ms" transform="translate(25, 0)">
@@ -128,7 +128,7 @@
     </svg>
 
       <text class="stat bold" x="25" y="14" style="font-size: 16px">Total PRs:</text>
-      <text class="stat" x="150" y="14" data-testid="prs" style="font-size: 16px">884</text>
+      <text class="stat" x="150" y="14" data-testid="prs" style="font-size: 16px">885</text>
     </g>
   </g><g transform="translate(0, 81)">
     <g class="stagger" style="animation-delay: 750ms" transform="translate(25, 0)">
@@ -138,7 +138,7 @@
     </svg>
 
       <text class="stat bold" x="25" y="14" style="font-size: 16px">PRs merged:</text>
-      <text class="stat" x="150" y="14" data-testid="prs-merged" style="font-size: 16px">724</text>
+      <text class="stat" x="150" y="14" data-testid="prs-merged" style="font-size: 16px">726</text>
     </g>
   </g><g transform="translate(0, 108)">
     <g class="stagger" style="animation-delay: 750ms" transform="translate(25, 0)">
@@ -148,7 +148,7 @@
     </svg>
 
       <text class="stat bold" x="25" y="14" style="font-size: 16px">PRs reviewed:</text>
-      <text class="stat" x="150" y="14" data-testid="prs-reviewed" style="font-size: 16px">397</text>
+      <text class="stat" x="150" y="14" data-testid="prs-reviewed" style="font-size: 16px">406</text>
     </g>
   </g><g transform="translate(0, 135)">
     <g class="stagger" style="animation-delay: 900ms" transform="translate(25, 0)">
@@ -174,4 +174,4 @@
     </svg>
 
         </g>
-      <style>* { animation: none !important; } .header, .stagger, .rank-text { opacity: 1 !important; } .rank-circle { stroke-dashoffset: 56.366960709065914 !important; } .header { font-size: 20px; }</style><metadata id="github-api-stats">{"source": "GitHub APIs (public activity); commits from authored public and private history", "stars": 28, "commits": 9920, "prs": 884, "prs-merged": 724, "prs-reviewed": 397, "issues": 330, "contribs": 32}</metadata></svg>
+      <style>* { animation: none !important; } .header, .stagger, .rank-text { opacity: 1 !important; } .rank-circle { stroke-dashoffset: 56.366960709065914 !important; } .header { font-size: 20px; }</style><metadata id="github-api-stats">{"source": "GitHub APIs (public activity); commits from authored public and private history", "stars": 28, "commits": 9957, "prs": 885, "prs-merged": 726, "prs-reviewed": 406, "issues": 330, "contribs": 32}</metadata></svg>
